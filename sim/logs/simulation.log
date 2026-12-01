@@ -1,0 +1,3527 @@
+VCD info: dumpfile dump.vcd opened for output.
+
+================================
+TEST 1: RESET
+================================
+PASS: VALID outputs low during reset
+PASS: No stale VALID after reset
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+TEST 1 PASSED
+
+================================
+TEST 2: FULL WRITE AND READ
+================================
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=11223344 Actual=11223344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=deadbeef Actual=deadbeef
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+TEST 2 PASSED
+
+================================
+TEST 3: ALL 16 WSTRB PATTERNS
+================================
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=0000
+RDATA Expected=11223344 Actual=11223344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=0001
+RDATA Expected=112233dd Actual=112233dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=0010
+RDATA Expected=1122cc44 Actual=1122cc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=0011
+RDATA Expected=1122ccdd Actual=1122ccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=0100
+RDATA Expected=11bb3344 Actual=11bb3344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=0101
+RDATA Expected=11bb33dd Actual=11bb33dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=0110
+RDATA Expected=11bbcc44 Actual=11bbcc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=0111
+RDATA Expected=11bbccdd Actual=11bbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=1000
+RDATA Expected=aa223344 Actual=aa223344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=1001
+RDATA Expected=aa2233dd Actual=aa2233dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=1010
+RDATA Expected=aa22cc44 Actual=aa22cc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=1011
+RDATA Expected=aa22ccdd Actual=aa22ccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=1100
+RDATA Expected=aabb3344 Actual=aabb3344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=1101
+RDATA Expected=aabb33dd Actual=aabb33dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=1110
+RDATA Expected=aabbcc44 Actual=aabbcc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG0 WSTRB=1111
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=0000
+RDATA Expected=11223344 Actual=11223344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=0001
+RDATA Expected=112233dd Actual=112233dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=0010
+RDATA Expected=1122cc44 Actual=1122cc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=0011
+RDATA Expected=1122ccdd Actual=1122ccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=0100
+RDATA Expected=11bb3344 Actual=11bb3344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=0101
+RDATA Expected=11bb33dd Actual=11bb33dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=0110
+RDATA Expected=11bbcc44 Actual=11bbcc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=0111
+RDATA Expected=11bbccdd Actual=11bbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=1000
+RDATA Expected=aa223344 Actual=aa223344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=1001
+RDATA Expected=aa2233dd Actual=aa2233dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=1010
+RDATA Expected=aa22cc44 Actual=aa22cc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=1011
+RDATA Expected=aa22ccdd Actual=aa22ccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=1100
+RDATA Expected=aabb3344 Actual=aabb3344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=1101
+RDATA Expected=aabb33dd Actual=aabb33dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=1110
+RDATA Expected=aabbcc44 Actual=aabbcc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG1 WSTRB=1111
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=0000
+RDATA Expected=11223344 Actual=11223344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=0001
+RDATA Expected=112233dd Actual=112233dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=0010
+RDATA Expected=1122cc44 Actual=1122cc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=0011
+RDATA Expected=1122ccdd Actual=1122ccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=0100
+RDATA Expected=11bb3344 Actual=11bb3344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=0101
+RDATA Expected=11bb33dd Actual=11bb33dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=0110
+RDATA Expected=11bbcc44 Actual=11bbcc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=0111
+RDATA Expected=11bbccdd Actual=11bbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=1000
+RDATA Expected=aa223344 Actual=aa223344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=1001
+RDATA Expected=aa2233dd Actual=aa2233dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=1010
+RDATA Expected=aa22cc44 Actual=aa22cc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=1011
+RDATA Expected=aa22ccdd Actual=aa22ccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=1100
+RDATA Expected=aabb3344 Actual=aabb3344
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=1101
+RDATA Expected=aabb33dd Actual=aabb33dd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=1110
+RDATA Expected=aabbcc44 Actual=aabbcc44
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+REG2 WSTRB=1111
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+TEST 3 PASSED
+
+================================
+TEST 4: READ-ONLY REGISTER
+================================
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+TEST 4 PASSED
+
+================================
+TEST 5: UNMAPPED ADDRESSES
+================================
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=aabbccdd Actual=aabbccdd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+TEST 5 PASSED
+
+================================
+TEST 6: AW AND W ARRIVAL ORDER
+================================
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+RDATA Expected=11111111 Actual=11111111
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+RDATA Expected=22222222 Actual=22222222
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+RDATA Expected=33333333 Actual=33333333
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+TEST 6 PASSED
+
+================================
+TEST 7: READ AND WRITE BACKPRESSURE
+================================
+PASS: Write response remains stable
+PASS: Write response remains stable
+PASS: Write response remains stable
+PASS: Write response remains stable
+PASS: Write response remains stable
+PASS: Write response remains stable
+PASS: Write response remains stable
+PASS: Write response remains stable
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+RDATA Expected=87654321 Actual=87654321
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+PASS: Read response remains stable
+PASS: Read response remains stable
+PASS: Read response remains stable
+PASS: Read response remains stable
+PASS: Read response remains stable
+PASS: Read response remains stable
+PASS: Read response remains stable
+PASS: Read response remains stable
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Pending read unchanged during write
+RDATA Expected=87654321 Actual=87654321
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=cafebabe Actual=cafebabe
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+TEST 7 PASSED
+
+================================
+TEST 8: BACK-TO-BACK TRANSACTIONS
+================================
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+RDATA Expected=10000012 Actual=10000012
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000013 Actual=10000013
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000012 Actual=10000012
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000013 Actual=10000013
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000012 Actual=10000012
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000013 Actual=10000013
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000012 Actual=10000012
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000013 Actual=10000013
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000012 Actual=10000012
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000013 Actual=10000013
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000012 Actual=10000012
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000013 Actual=10000013
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000012 Actual=10000012
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000013 Actual=10000013
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+PASS: No lost or duplicated write transfers
+PASS: No lost or duplicated read transfers
+RDATA Expected=10000012 Actual=10000012
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000013 Actual=10000013
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+TEST 8 PASSED
+
+================================
+TEST 9: SIMULTANEOUS READ AND WRITE
+================================
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00000 Actual=abc00000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00001 Actual=abc00001
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00002 Actual=abc00002
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00003 Actual=abc00003
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00004 Actual=abc00004
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00005 Actual=abc00005
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00006 Actual=abc00006
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00007 Actual=abc00007
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00008 Actual=abc00008
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00009 Actual=abc00009
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=abc00009 Actual=abc00009
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000013 Actual=10000013
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=10000011 Actual=10000011
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+TEST 9 PASSED
+
+================================
+TEST 10: RESET MID-TRANSACTION
+================================
+PASS: VALID outputs low during reset
+PASS: No stale VALID after reset
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+RDATA Expected=1234abcd Actual=1234abcd
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+PASS: VALID outputs low during reset
+PASS: No stale VALID after reset
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+PASS: VALID outputs low during reset
+PASS: No stale VALID after reset
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+PASS: VALID outputs low during reset
+PASS: No stale VALID after reset
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+RDATA Expected=55aa55aa Actual=55aa55aa
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+TEST 10 PASSED
+
+================================
+TEST 11: 500 RANDOM ACCESSES
+================================
+
+Random access 1
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 2
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 3
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 4
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 5
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 6
+RDATA Expected=09aa55aa Actual=09aa55aa
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 7
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 8
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 9
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 10
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 11
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 12
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 13
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 14
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 15
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 16
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 17
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 18
+RDATA Expected=57aa333a Actual=57aa333a
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 19
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 20
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 21
+RDATA Expected=69eb0000 Actual=69eb0000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 22
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 23
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 24
+RDATA Expected=9e000000 Actual=9e000000
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 25
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 26
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 27
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 28
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 29
+RDATA Expected=69900400 Actual=69900400
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 30
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 31
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 32
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 33
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 34
+RDATA Expected=5b901ab6 Actual=5b901ab6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 35
+RDATA Expected=82749b04 Actual=82749b04
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 36
+RDATA Expected=5b901ab6 Actual=5b901ab6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 37
+RDATA Expected=5b901ab6 Actual=5b901ab6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 38
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 39
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 40
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 41
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 42
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 43
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 44
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 45
+RDATA Expected=82749b04 Actual=82749b04
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 46
+RDATA Expected=82749b04 Actual=82749b04
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 47
+RDATA Expected=5ece1ab6 Actual=5ece1ab6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 48
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 49
+RDATA Expected=5ece1ab6 Actual=5ece1ab6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 50
+RDATA Expected=5ece1ab6 Actual=5ece1ab6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 51
+RDATA Expected=5ece1ab6 Actual=5ece1ab6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 52
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 53
+RDATA Expected=9e65a98e Actual=9e65a98e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 54
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 55
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 56
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 57
+RDATA Expected=5ece90b6 Actual=5ece90b6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 58
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 59
+RDATA Expected=5ef690b6 Actual=5ef690b6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 60
+RDATA Expected=82879be5 Actual=82879be5
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 61
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 62
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 63
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 64
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 65
+RDATA Expected=5ef690b6 Actual=5ef690b6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 66
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 67
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 68
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 69
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 70
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 71
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 72
+RDATA Expected=b38390b6 Actual=b38390b6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 73
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 74
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 75
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 76
+RDATA Expected=29870014 Actual=29870014
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 77
+RDATA Expected=2e653c5d Actual=2e653c5d
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 78
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 79
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 80
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 81
+RDATA Expected=29870014 Actual=29870014
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 82
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 83
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 84
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 85
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 86
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 87
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 88
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 89
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 90
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 91
+RDATA Expected=57873c14 Actual=57873c14
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 92
+RDATA Expected=b38390b6 Actual=b38390b6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 93
+RDATA Expected=b38390b6 Actual=b38390b6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 94
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 95
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 96
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 97
+RDATA Expected=57873c14 Actual=57873c14
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 98
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 99
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 100
+RDATA Expected=f473958e Actual=f473958e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 101
+RDATA Expected=57873c14 Actual=57873c14
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 102
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 103
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 104
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 105
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 106
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 107
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 108
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 109
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 110
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 111
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 112
+RDATA Expected=f416198e Actual=f416198e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 113
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 114
+RDATA Expected=a742af16 Actual=a742af16
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 115
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 116
+RDATA Expected=a742af16 Actual=a742af16
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 117
+RDATA Expected=a742af16 Actual=a742af16
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 118
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 119
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 120
+RDATA Expected=f416198e Actual=f416198e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 121
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 122
+RDATA Expected=78c714cf Actual=78c714cf
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 123
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 124
+RDATA Expected=f416198e Actual=f416198e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 125
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 126
+RDATA Expected=a76a0270 Actual=a76a0270
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 127
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 128
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 129
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 130
+RDATA Expected=91c01423 Actual=91c01423
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 131
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 132
+RDATA Expected=a7e386c3 Actual=a7e386c3
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 133
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 134
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 135
+RDATA Expected=915a1450 Actual=915a1450
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 136
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 137
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 138
+RDATA Expected=4140628e Actual=4140628e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 139
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 140
+RDATA Expected=69e386d3 Actual=69e386d3
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 141
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 142
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 143
+RDATA Expected=4120628e Actual=4120628e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 144
+RDATA Expected=4120628e Actual=4120628e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 145
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 146
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 147
+RDATA Expected=f35a14e7 Actual=f35a14e7
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 148
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 149
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 150
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 151
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 152
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 153
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 154
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 155
+RDATA Expected=69e3a241 Actual=69e3a241
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 156
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 157
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 158
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 159
+RDATA Expected=69e3a241 Actual=69e3a241
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 160
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 161
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 162
+RDATA Expected=69e3a241 Actual=69e3a241
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 163
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 164
+RDATA Expected=70ab008e Actual=70ab008e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 165
+RDATA Expected=70ab008e Actual=70ab008e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 166
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 167
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 168
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 169
+RDATA Expected=69e3a241 Actual=69e3a241
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 170
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 171
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 172
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 173
+RDATA Expected=46901241 Actual=46901241
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 174
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 175
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 176
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 177
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 178
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 179
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 180
+RDATA Expected=bedc65b9 Actual=bedc65b9
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 181
+RDATA Expected=7cab7f8e Actual=7cab7f8e
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 182
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 183
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 184
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 185
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 186
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 187
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 188
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 189
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 190
+RDATA Expected=18b49c31 Actual=18b49c31
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 191
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 192
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 193
+RDATA Expected=18b49c31 Actual=18b49c31
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 194
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 195
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 196
+RDATA Expected=f2b49ce5 Actual=f2b49ce5
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 197
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 198
+RDATA Expected=f2b49ce5 Actual=f2b49ce5
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 199
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 200
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 201
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 202
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 203
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 204
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 205
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 206
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 207
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 208
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 209
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 210
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 211
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 212
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 213
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 214
+RDATA Expected=4390dcd6 Actual=4390dcd6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 215
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 216
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 217
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 218
+RDATA Expected=5807b144 Actual=5807b144
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 219
+RDATA Expected=4f31fce3 Actual=4f31fce3
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 220
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 221
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 222
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 223
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 224
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 225
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 226
+RDATA Expected=4f31fce3 Actual=4f31fce3
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 227
+RDATA Expected=4390dc46 Actual=4390dc46
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 228
+RDATA Expected=5807b144 Actual=5807b144
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 229
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 230
+RDATA Expected=4390dc46 Actual=4390dc46
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 231
+RDATA Expected=4f31fce3 Actual=4f31fce3
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 232
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 233
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 234
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 235
+RDATA Expected=585bb144 Actual=585bb144
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 236
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 237
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 238
+RDATA Expected=585bb144 Actual=585bb144
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 239
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 240
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 241
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 242
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 243
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 244
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 245
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 246
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 247
+RDATA Expected=c1138483 Actual=c1138483
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 248
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 249
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 250
+RDATA Expected=4f9a3b87 Actual=4f9a3b87
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 251
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 252
+RDATA Expected=c1e0766b Actual=c1e0766b
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 253
+RDATA Expected=585bb173 Actual=585bb173
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 254
+RDATA Expected=c1e0766b Actual=c1e0766b
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 255
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 256
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 257
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 258
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 259
+RDATA Expected=4f9a3b87 Actual=4f9a3b87
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 260
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 261
+RDATA Expected=72708c59 Actual=72708c59
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 262
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 263
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 264
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 265
+RDATA Expected=4f9a3b87 Actual=4f9a3b87
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 266
+RDATA Expected=4f9a3b87 Actual=4f9a3b87
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 267
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 268
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 269
+RDATA Expected=c1e01951 Actual=c1e01951
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 270
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 271
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 272
+RDATA Expected=4f9a3b87 Actual=4f9a3b87
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 273
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 274
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 275
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 276
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 277
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 278
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 279
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 280
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 281
+RDATA Expected=4f9ae915 Actual=4f9ae915
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 282
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 283
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 284
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 285
+RDATA Expected=e3e005c7 Actual=e3e005c7
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 286
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 287
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 288
+RDATA Expected=6cd1a6d8 Actual=6cd1a6d8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 289
+RDATA Expected=4f9ae915 Actual=4f9ae915
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 290
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 291
+RDATA Expected=4f9ae915 Actual=4f9ae915
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 292
+RDATA Expected=6cd1a6d8 Actual=6cd1a6d8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 293
+RDATA Expected=e3e005c7 Actual=e3e005c7
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 294
+RDATA Expected=6cd1a6d8 Actual=6cd1a6d8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 295
+RDATA Expected=e3e005c7 Actual=e3e005c7
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 296
+RDATA Expected=6cd1a6d8 Actual=6cd1a6d8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 297
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 298
+RDATA Expected=6cd1a6d8 Actual=6cd1a6d8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 299
+RDATA Expected=4f9ae915 Actual=4f9ae915
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 300
+RDATA Expected=e3e005c7 Actual=e3e005c7
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 301
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 302
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 303
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 304
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 305
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 306
+RDATA Expected=6cd1a6d8 Actual=6cd1a6d8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 307
+RDATA Expected=776a0cc7 Actual=776a0cc7
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 308
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 309
+RDATA Expected=4f9ae915 Actual=4f9ae915
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 310
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 311
+RDATA Expected=4f9ae915 Actual=4f9ae915
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 312
+RDATA Expected=4f9ae915 Actual=4f9ae915
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 313
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 314
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 315
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 316
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 317
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 318
+RDATA Expected=6cd1a6d8 Actual=6cd1a6d8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 319
+RDATA Expected=8e6aab1c Actual=8e6aab1c
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 320
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 321
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 322
+RDATA Expected=4f9ae9ef Actual=4f9ae9ef
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 323
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 324
+RDATA Expected=6cd1a6d8 Actual=6cd1a6d8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 325
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 326
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 327
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 328
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 329
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 330
+RDATA Expected=4f9ae9ef Actual=4f9ae9ef
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 331
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 332
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 333
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 334
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 335
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 336
+RDATA Expected=8e72ab76 Actual=8e72ab76
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 337
+RDATA Expected=8e72ab76 Actual=8e72ab76
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 338
+RDATA Expected=8e72ab76 Actual=8e72ab76
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 339
+RDATA Expected=62d190d8 Actual=62d190d8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 340
+RDATA Expected=4f9ae9ef Actual=4f9ae9ef
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 341
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 342
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 343
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 344
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 345
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 346
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 347
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 348
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 349
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 350
+RDATA Expected=8e72ab76 Actual=8e72ab76
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 351
+RDATA Expected=6208e368 Actual=6208e368
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 352
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 353
+RDATA Expected=6208e368 Actual=6208e368
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 354
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 355
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 356
+RDATA Expected=562d8eac Actual=562d8eac
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 357
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 358
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 359
+RDATA Expected=62089992 Actual=62089992
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 360
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 361
+RDATA Expected=8e72ab76 Actual=8e72ab76
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 362
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 363
+RDATA Expected=c87d8eac Actual=c87d8eac
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 364
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 365
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 366
+RDATA Expected=c87d8eac Actual=c87d8eac
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 367
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 368
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 369
+RDATA Expected=8e72ab76 Actual=8e72ab76
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 370
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 371
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 372
+RDATA Expected=c87d8eac Actual=c87d8eac
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 373
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 374
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 375
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 376
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 377
+RDATA Expected=11d3a023 Actual=11d3a023
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 378
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 379
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 380
+RDATA Expected=0b7d0016 Actual=0b7d0016
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 381
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 382
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 383
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 384
+RDATA Expected=0b7d0016 Actual=0b7d0016
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 385
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 386
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 387
+RDATA Expected=8e72a91c Actual=8e72a91c
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 388
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 389
+RDATA Expected=11f04d23 Actual=11f04d23
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 390
+RDATA Expected=8e72a91c Actual=8e72a91c
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 391
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 392
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 393
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 394
+RDATA Expected=0be90016 Actual=0be90016
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 395
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 396
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 397
+RDATA Expected=0be90016 Actual=0be90016
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 398
+RDATA Expected=0be90016 Actual=0be90016
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 399
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 400
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 401
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 402
+RDATA Expected=8e72a91c Actual=8e72a91c
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 403
+RDATA Expected=0be90016 Actual=0be90016
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 404
+RDATA Expected=37f08623 Actual=37f08623
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 405
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 406
+RDATA Expected=8e72a91c Actual=8e72a91c
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 407
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 408
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 409
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 410
+RDATA Expected=a1e90043 Actual=a1e90043
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 411
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 412
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 413
+RDATA Expected=a1e90043 Actual=a1e90043
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 414
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 415
+RDATA Expected=a169001c Actual=a169001c
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 416
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 417
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 418
+RDATA Expected=bf53b91c Actual=bf53b91c
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 419
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 420
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 421
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 422
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 423
+RDATA Expected=bf53b91c Actual=bf53b91c
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 424
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 425
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 426
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 427
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 428
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 429
+RDATA Expected=57f06223 Actual=57f06223
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 430
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 431
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 432
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 433
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 434
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 435
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 436
+RDATA Expected=57f06223 Actual=57f06223
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 437
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 438
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 439
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 440
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 441
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 442
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 443
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 444
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 445
+RDATA Expected=d40cdea8 Actual=d40cdea8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 446
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 447
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 448
+RDATA Expected=e2828d40 Actual=e2828d40
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 449
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 450
+RDATA Expected=e2828d40 Actual=e2828d40
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 451
+RDATA Expected=d40cdea8 Actual=d40cdea8
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 452
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 453
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 454
+RDATA Expected=e2828d40 Actual=e2828d40
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 455
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 456
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 457
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 458
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 459
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 460
+RDATA Expected=e115dec2 Actual=e115dec2
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 461
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 462
+RDATA Expected=e2828d40 Actual=e2828d40
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 463
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 464
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 465
+RDATA Expected=e2828d40 Actual=e2828d40
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 466
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 467
+RDATA Expected=c5d1dec2 Actual=c5d1dec2
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 468
+RDATA Expected=e2828d40 Actual=e2828d40
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 469
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 470
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 471
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 472
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 473
+RDATA Expected=930162e6 Actual=930162e6
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 474
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 475
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 476
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 477
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 478
+BRESP Expected=10 Actual=10
+PASS: Write response correct
+
+Random access 479
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 480
+RDATA Expected=41ef1482 Actual=41ef1482
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 481
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 482
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 483
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 484
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 485
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 486
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 487
+RDATA Expected=20736240 Actual=20736240
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 488
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 489
+RDATA Expected=20736240 Actual=20736240
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 490
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 491
+RDATA Expected=01388d02 Actual=01388d02
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 492
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 493
+BRESP Expected=11 Actual=11
+PASS: Write response correct
+
+Random access 494
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 495
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 496
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 497
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 498
+RDATA Expected=20736240 Actual=20736240
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+
+Random access 499
+BRESP Expected=00 Actual=00
+PASS: Write response correct
+
+Random access 500
+RDATA Expected=00000000 Actual=00000000
+RRESP Expected=11 Actual=11
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=20736240 Actual=20736240
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=b45494b0 Actual=b45494b0
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=9ee38d3c Actual=9ee38d3c
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+RDATA Expected=12345678 Actual=12345678
+RRESP Expected=00 Actual=00
+PASS: Read data correct
+PASS: Read response correct
+PASS: All 500 random accesses completed
+TEST 11 PASSED
+
+================================
+     FINAL SIMULATION SUMMARY
+================================
+Total Tests     = 11
+Passed Tests    = 11
+Failed Tests    = 0
+Total Checks    = 1218
+Passed Checks   = 1218
+Total Errors    = 0
+Random Reads    = 253
+Random Writes   = 247
+Random Accesses = 500
+ALL 11 TESTS PASSED
+ALL TESTS PASSED
+================================
+../tb/tb_axi4_lite_slave.sv:982: $finish called at 52420000 (1ps)
